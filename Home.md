@@ -60,4 +60,5 @@ if you have some more ideas for variables please contact me.
 * Spigot/Bukkit Support
 
 ## Contact 
-[Discord](https://discord.gg/u2y2Vxd4kd)
+* [Discord](https://discord.gg/BNeDydT8Hp)
+* [English Support](https://discord.gg/u2y2Vxd4kd)

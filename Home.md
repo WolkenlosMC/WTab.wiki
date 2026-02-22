@@ -8,7 +8,7 @@ It is an open-source plugin!
 
 **Support** on [Discord](https://discord.gg/u2y2Vxd4kd).
 ## Version 
-Only testet on 1.19.x - 1.20.x yet, but it should work on every version from 1.16.x - 1.20.x .
+Only testet on 1.19.x - 1.21.x yet, but it should work on every version from 1.16.x - 1.21.x .
 ## Requirements
 You can use this plugin without any of these requirements but I recomment them.
 * [Luckperms](https://luckperms.net) - This plugin is compatible with luckperms, you are abled to edit the prefix of your luckperms ranks
